@@ -1,0 +1,558 @@
+{
+  "categories": [
+    {
+      "id": "de202026-1215-4000-8000-000000000001",
+      "name": "Natación y buceo",
+      "subtitle": "Domina el agua",
+      "sourceName": "buceo y natacion accesorios"
+    },
+    {
+      "id": "de202026-1215-4000-8000-000000000002",
+      "name": "Fitness y entrenamiento",
+      "subtitle": "Tu próxima repetición",
+      "sourceName": "Accesorios fitness de entrenamiento"
+    },
+    {
+      "id": "de202026-1215-4000-8000-000000000003",
+      "name": "Fútbol y entrenamiento",
+      "subtitle": "Todo empieza en la cancha",
+      "sourceName": "Futbol entrenamiento personalizado"
+    },
+    {
+      "id": "de202026-1215-4000-8000-000000000004",
+      "name": "Deporte infantil",
+      "subtitle": "Pequeños grandes deportistas",
+      "sourceName": "Infantil-equipamiento deportivo"
+    },
+    {
+      "id": "de202026-1215-4000-8000-000000000005",
+      "name": "Boxeo y combate",
+      "subtitle": "Entrena con determinación",
+      "sourceName": "Equipo de boxeo"
+    },
+    {
+      "id": "de202026-1215-4000-8000-000000000006",
+      "name": "Vóley",
+      "subtitle": "Eleva tu juego",
+      "sourceName": "VOLEY MATERIAL DEPORTIVO"
+    },
+    {
+      "id": "de202026-1215-4000-8000-000000000007",
+      "name": "Pelotas, raquetas y béisbol",
+      "subtitle": "Encuentra tu deporte",
+      "sourceName": "Pelotas  raquetas beisbol"
+    },
+    {
+      "id": "de202026-1215-4000-8000-000000000008",
+      "name": "Pilates, yoga y fajas",
+      "subtitle": "Fuerza en equilibrio",
+      "sourceName": "Pilates/yoga/fajas"
+    },
+    {
+      "id": "de202026-1215-4000-8000-000000000009",
+      "name": "Accesorios de natación y buceo",
+      "subtitle": "Explora bajo el agua",
+      "sourceName": "Accesorios de natación y buceo"
+    }
+  ],
+  "products": [
+    {
+      "id": "de202026-1215-4001-8000-000000000030",
+      "name": "Juego de mancuernas ajustables 20kg",
+      "categoryId": "de202026-1215-4000-8000-000000000002",
+      "price": 180,
+      "originalPrice": 200,
+      "description": "Puedes elegir diferentes pesos de acuerdo a tus propias preferencias para satisfacer las necesidades de intensidad de ti y tu familia en diferentes etapas de ejercicio.\r\n5 modos: juego de mancuernas ajustables XTREME , con 5 modos de uso: como mancuernas,como barra corta y larga, pesa Rusa y push up.\r\nLleva mancuernas a tu hogar, construye tu gimnasio en casa. Comienza tu viaje de fitness con un entrenamiento de mancuernas",
+      "image": "/images/693b1c8fd1647_WR2Z6emPeG1JDO8v0aOj-4e2c80c4.png",
+      "images": [
+        "/images/693b1c8fd1647_WR2Z6emPeG1JDO8v0aOj-4e2c80c4.png",
+        "/images/693b1c8fd20ac_TdhHcUljbV5W77QrmaI7-9354d061.png"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 98,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "Oferta",
+      "sourceId": "30",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=30"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000080",
+      "name": "Pelota futbol",
+      "categoryId": "de202026-1215-4000-8000-000000000003",
+      "price": 35,
+      "description": "PELOTA  MATERIAL PVC VULCANIZADO DE 3 CAPAS , PARA TODO TERRENO\r\n\r\nNUMERO : 3-4-5\r\n\r\nMaterial PVC Vulcanizado\r\nDe 3 capas vulcanizado\r\nPeso y medida oficial",
+      "image": "/images/693b815f56ada_WhatsApp-Image-2025-09-26-at-7-15-06-PM-3--224aa81f.jpeg",
+      "images": [
+        "/images/693b815f56ada_WhatsApp-Image-2025-09-26-at-7-15-06-PM-3--224aa81f.jpeg",
+        "/images/693b815f56e10_chatgpt-image-5-ago-2025-224257-046633ab.png",
+        "/images/693b815f57194_WhatsApp-Image-2025-07-02-at-8-59-03-PM-f9303b9d.jpeg",
+        "/images/693b815f57d3d_WhatsApp-Image-2025-07-02-at-8-49-11-PM-16e4c24b.jpeg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "80",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=80"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000142",
+      "name": "Guantes de boxeo nacional",
+      "categoryId": "de202026-1215-4000-8000-000000000005",
+      "price": 35,
+      "description": "PAR DE GUANTES CUERINA  ECONOMICOS (UNO PARA CADA MANO) PREGUNTAR POR COLORES DISPONIBLES .\r\n-TAMAÑO STANDAR ADULTO\r\n-TAMBIEN TENEMOS PARA NIÑOS ",
+      "image": "/images/6966e83da3610_WhatsApp-Image-2026-01-13-at-6-59-43-PM-5--c38e28cb.jpeg",
+      "images": [
+        "/images/6966e83da3610_WhatsApp-Image-2026-01-13-at-6-59-43-PM-5--c38e28cb.jpeg",
+        "/images/6966e83da38cf_WhatsApp-Image-2026-01-13-at-6-59-41-PM-3--27f5714c.jpeg",
+        "/images/6966e83da3b73_WhatsApp-Image-2026-01-13-at-7-13-05-PM-9759186e.jpeg",
+        "/images/6966e83da4475_7fee3080-edc8-4835-ae6d-f57a87e1af44-76edc54f.jpg"
+      ],
+      "color": "",
+      "sizes": [
+        "ADULTOS Y NIÑOS"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "142",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=142"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000010",
+      "name": "Máscara de buceo vidrio -más snorkel",
+      "categoryId": "de202026-1215-4000-8000-000000000001",
+      "price": 80,
+      "description": "Snorkel de silicona con borde pvc resistente \r\nVisor de vidrio Templado con correa ajustable para cualquier talla.",
+      "image": "/images/6a07cb32eb11f_WhatsApp-Image-2026-05-15-at-8-37-34-PM_opt-0e556019.webp",
+      "images": [
+        "/images/6a07cb32eb11f_WhatsApp-Image-2026-05-15-at-8-37-34-PM_opt-0e556019.webp",
+        "/images/6a07cb32eb342_ed8f84fd-3457-4da1-a887-eeb6aa181e47-93f77c52.jpg",
+        "/images/693b1708f3c7c_934fb411-653e-4934-8b35-10fd3d3055b8-79ad78d1.webp"
+      ],
+      "color": "",
+      "sizes": [
+        "marillo",
+        "naranja"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "10",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=10"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000024",
+      "name": "Mini escaladora mini elíptica",
+      "categoryId": "de202026-1215-4000-8000-000000000002",
+      "price": 180,
+      "description": "Mini escaladora de paso portátil con bandas de resistencia y pantalla. Equipo de entrenamiento para usar en el hogar para hombres y mujeres.Pueden trabajar todo el cuerpo completo, mediante el ejercicio, escalera y fitness.\r\nEs de alta calidad, perfecto para trabajar más de 20 músculos centrales diferentes mediante el uso de ejercicios aeróbicos para ayudar a tonificar el pecho, la espalda y los hombros, además de ejercitar la parte interna y externa de los muslos, abdominales y oblicuos. Soporta hasta 100 kg. \r\nCon solo usarlo durante 20 minutos todos los días.",
+      "image": "/images/693b59e31f85c_693b1afb1d064_d879983c-a153-4ea8-8381-e026ad60de83-873e3f27.webp",
+      "images": [
+        "/images/693b59e31f85c_693b1afb1d064_d879983c-a153-4ea8-8381-e026ad60de83-873e3f27.webp",
+        "/images/693b59e31fa7f_267a5c1d-39bf-46fc-8678-62d43c68e84d-40f79a91.webp"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 98,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "Destacado",
+      "sourceId": "24",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=24"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000026",
+      "name": "5ligas elásticas cerradas largas crossfit",
+      "categoryId": "de202026-1215-4000-8000-000000000002",
+      "price": 150,
+      "description": "La banda de resistencia se puede combinar con la mayoría de las máquinas del gimnasio para ayudarte a practicar más y mejorar tus resultados.\r\n\r\nMaterial: Látex\r\n\r\nSet de 5 bandas (rojo, amarillo,morado ,verde ,azul)\r\nDIFERENTES RESISTENCIAS.",
+      "image": "/images/693b1b71a31f0_f13e408b-d452-4ae9-8a0d-0160af01b320-96f99da6.webp",
+      "images": [
+        "/images/693b1b71a31f0_f13e408b-d452-4ae9-8a0d-0160af01b320-96f99da6.webp",
+        "/images/693b1b71a340f_d011babb-800e-41a0-b3e8-4debe5653212-c16d77c2.webp",
+        "/images/693b1b71a35be_3732e426-44e7-454a-94f9-f8de8e4ad073-6b89b16d.webp",
+        "/images/693b5b105459a_WhatsApp-Image-2025-09-26-at-7-15-04-PM-2--2e126254.jpeg",
+        "/images/693b5b1054927_WhatsApp-Image-2025-09-26-at-7-15-04-PM-1--2250c33c.jpeg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "Destacado",
+      "sourceId": "26",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=26"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000199",
+      "name": "Rueda abdominal",
+      "categoryId": "de202026-1215-4000-8000-000000000002",
+      "price": 35,
+      "description": "La rueda para hacer abdominales es uno de los productos más solicitados y eficaces, el cual te permite hacer una rutina completa para endurecer los músculos y tonificar el abdomen. El diseño de esta rueda es superpráctico y fácil de manejar, se recomienda usarlo siempre en una superficie plana donde la rueda pueda girar sin ningún tipo de problema y así poder evitar que esta se enrede y retrase cada uno de tus movimientos.",
+      "image": "/images/6af66cc195c13_206497-6f467cc4.jpg",
+      "images": [
+        "/images/6af66cc195c13_206497-6f467cc4.jpg",
+        "/images/6af66cc195f31_206494-5944f272.jpg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "199",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=199"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000114",
+      "name": "Guantes de arquero con varilla",
+      "categoryId": "de202026-1215-4000-8000-000000000003",
+      "price": 55,
+      "description": "Estos guantes se amoldan perfectamente a la mano gracias a la palma pre-formada combinada con un puño elástico. Sus ventajas adherencia Palma pre-formada de látex para ofrecer un mejor agarre del balon.\r\n\r\nExcelente resistencia perfecto para los entrenamientos y partidos fulbito. (Grass  sintético ó Losa) \r\nEstos guantes se amoldan perfectamente a la mano gracias a la palma pre-formada.\r\nPalma de látex de espesor mayor 3mm, absorbe con eficacia el impacto y antideslizante.\r\n\r\n– Látex sintético pakistan\r\n– CORTE FLAT.",
+      "image": "/images/694759a8904f9_WhatsApp-Image-2025-12-20-at-9-20-29-PM-3--4dbb664e.jpeg",
+      "images": [
+        "/images/694759a8904f9_WhatsApp-Image-2025-12-20-at-9-20-29-PM-3--4dbb664e.jpeg",
+        "/images/694754afb2c69_WhatsApp-Image-2025-03-26-at-8-08-16-PM-3ac92c53.jpeg",
+        "/images/694754afb2dd8_WhatsApp-Image-2025-03-26-at-8-08-16-PM-1--4967d178.jpeg",
+        "/images/694754afb3882_WhatsApp-Image-2025-03-26-at-8-08-16-PM-2--80dc3f95.jpeg",
+        "/images/694754afb39e7_WhatsApp-Image-2025-03-26-at-8-08-15-PM-5a8a8139.jpeg",
+        "/images/694759a890883_694754afb2a2f_WhatsApp-Image-2025-03-26-at-8-08-16-PM-3--cb8b1e56.jpg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "114",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=114"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000105",
+      "name": "Conos de entrenamiento",
+      "categoryId": "de202026-1215-4000-8000-000000000003",
+      "price": 34,
+      "description": "DOCENA 34 SOLES- COLORES VARIADOS SEGUN EL STOK\r\n25CM DE ALTO ",
+      "image": "/images/69421c794e37e_WhatsApp-Image-2025-12-12-at-3-13-39-PM-6411b813.jpeg",
+      "images": [
+        "/images/69421c794e37e_WhatsApp-Image-2025-12-12-at-3-13-39-PM-6411b813.jpeg",
+        "/images/69421c794e580_WhatsApp-Image-2025-02-03-at-6-07-32-PM-ac5f8377.jpeg",
+        "/images/69421c794e6b9_WhatsApp-Image-2025-02-03-at-6-07-32-PM-1--4a839ecf.jpeg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "105",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=105"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000085",
+      "name": "Par de arcos 1.20*80 plegables",
+      "categoryId": "de202026-1215-4000-8000-000000000004",
+      "price": 130,
+      "description": "Par de Arcos de Fútbol para Entrenamientos Plegables\r\n\r\nEstos arcos son perfectos para entrenamientos y partidos informales, ya que son fáciles de trasportar y montar en cualquier lugar, ya sea en el patio trasero o en el campo\r\n\r\nFácil de usar: configuración instantánea y fácil de plegar, simplemente gira para abrir en la dirección de la propagación de la portería.\r\nSeguro para jugadores y equipos de todas las edades.\r\nLa portería de entrenamiento plegable se pliega rápida y fácilmente para una instalación instantánea y fácil portabilidad, se guarda en una bolsa de transporte para un fácil almacenamiento a largo plazo y portabilidad.\r\nMedidas: 120x80x80CM\r\nIncluye estacas.viene con su funda\r\n\r\n\r\nprecio es de los dos arcos no incluye los accesorios ",
+      "image": "/images/693b8849c9ba7_WhatsApp-Image-2025-12-11-at-10-11-54-PM-effe0ffa.jpeg",
+      "images": [
+        "/images/693b8849c9ba7_WhatsApp-Image-2025-12-11-at-10-11-54-PM-effe0ffa.jpeg",
+        "/images/693b8849c9e12_chatgpt-image-24-jul-2025-204748-c15dbf5b.webp",
+        "/images/693b8849c9fac_c74387bd-33d5-4d86-bb47-8e56a5f43054-62a8ee66.webp"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "85",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=85"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000131",
+      "name": "Tablero canasta de basket mas pelota",
+      "categoryId": "de202026-1215-4000-8000-000000000004",
+      "price": 100,
+      "description": "tablero 60 *43 cm mas pelota de goma ",
+      "image": "/images/695338318fc95_WhatsApp-Image-2025-12-29-at-9-13-37-PM-1--b941c07e.jpeg",
+      "images": [
+        "/images/695338318fc95_WhatsApp-Image-2025-12-29-at-9-13-37-PM-1--b941c07e.jpeg",
+        "/images/69533831900b9_WhatsApp-Image-2025-12-29-at-9-13-34-PM-2--ab78220d.jpeg",
+        "/images/695338319049a_WhatsApp-Image-2025-12-29-at-9-13-33-PM-1--1a3e7285.jpeg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "131",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=131"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000148",
+      "name": "Guantes importados",
+      "categoryId": "de202026-1215-4000-8000-000000000005",
+      "price": 65,
+      "description": "GUANTES DE PU CUERO IMPORTADOS 8-10-12-14 ONZAS\r\nPREGUNTAR POR COLORES DISPONIBLES",
+      "image": "/images/6966f1c7df65b_WhatsApp-Image-2026-01-13-at-6-59-43-PM-1--d4642388.jpeg",
+      "images": [
+        "/images/6966f1c7df65b_WhatsApp-Image-2026-01-13-at-6-59-43-PM-1--d4642388.jpeg",
+        "/images/6966f1c7dfa8f_WhatsApp-Image-2026-01-13-at-6-59-40-PM-1--e942a4e3.jpeg",
+        "/images/6966f20282a8c_WhatsApp-Image-2026-01-13-at-6-59-42-PM-2--8b7c13a1.jpeg",
+        "/images/6966f20282cc8_WhatsApp-Image-2026-01-13-at-6-59-41-PM-6--9f9390b3.jpeg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 98,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "148",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=148"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000159",
+      "name": "Pelota voley acolchadas",
+      "categoryId": "de202026-1215-4000-8000-000000000006",
+      "price": 35,
+      "description": "Pelota de voley acolchada, suave y liviana, ideal para niñas -y grandes \r\n\r\nMaterial: pvc Microfibra (para un mejor agarre).\r\n\r\nTamaño: #5",
+      "image": "/images/696857059d012_WhatsApp-Image-2026-01-14-at-9-22-33-PM-2--c34f6677.jpeg",
+      "images": [
+        "/images/696857059d012_WhatsApp-Image-2026-01-14-at-9-22-33-PM-2--c34f6677.jpeg",
+        "/images/696857059d916_WhatsApp-Image-2026-01-14-at-9-22-34-PM-1--7eb63851.jpeg",
+        "/images/696857059dbd7_WhatsApp-Image-2026-01-14-at-9-22-34-PM-febea40c.jpeg",
+        "/images/696857059ddfa_OIP-4ddab16a.webp"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "159",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=159"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000158",
+      "name": "Rodillera importada voley",
+      "categoryId": "de202026-1215-4000-8000-000000000006",
+      "price": 30,
+      "description": "La rodillera deportiva Voley es la elección ideal para quienes practican voleibol y buscan protección y comodidad en cada jugada. Fabricada con una mezcla de nylon y spandex, ofrece una excelente transpirabilidad, permitiendo que tus piernas se mantengan frescas y secas durante el juego. Su diseño ergonómico se adapta perfectamente a la forma de la rodilla, brindando soporte sin restringir el movimiento.\r\n-TALLA STANDAR NIÑAS \r\n-TALLA ADULTO \r\nviene uno para cada rodilla\r\nTambien tenemos; mangas, protector para dedos, etc.\r\n",
+      "image": "/images/696855937aab6_WhatsApp-Image-2026-01-14-at-9-22-32-PM-2--781c4b91.jpeg",
+      "images": [
+        "/images/696855937aab6_WhatsApp-Image-2026-01-14-at-9-22-32-PM-2--781c4b91.jpeg",
+        "/images/696855937adca_WhatsApp-Image-2026-01-14-at-9-22-33-PM-3--dc2fdd5a.jpeg",
+        "/images/696855937b695_D_Q_NP_2X_624682-MLV100782549120_122025-E-40bba19f.webp",
+        "/images/6a07de80e4747_WhatsApp-Image-2026-01-14-at-9-22-35-PM-1--3d1c00f2.jpeg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "158",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=158"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000171",
+      "name": "Set raquetas pickleball",
+      "categoryId": "de202026-1215-4000-8000-000000000007",
+      "price": 80,
+      "description": "Paletas de Pickleball,Juego de 2 paletas de madera raquetas y 4  Pelotas,con bolsa de transporte de almacenamiento portátil",
+      "image": "/images/696bf523e9d17_WhatsApp-Image-2026-01-17-at-12-11-58-PM-4--6c1ac2d8.jpeg",
+      "images": [
+        "/images/696bf523e9d17_WhatsApp-Image-2026-01-17-at-12-11-58-PM-4--6c1ac2d8.jpeg",
+        "/images/696bf523ea070_WhatsApp-Image-2026-01-17-at-12-11-58-PM-3--0e812623.jpeg",
+        "/images/696bf523eac96_dc18339d-4716-4f95-8a17-08b51ee1701d-0084b5ab.jpg",
+        "/images/696bf523eafa2_WhatsApp-Image-2026-01-17-at-12-11-58-PM-6--bb9e7897.jpeg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 99,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "171",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=171"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000176",
+      "name": "Pelota basket",
+      "categoryId": "de202026-1215-4000-8000-000000000007",
+      "price": 30,
+      "description": "pelota de basket goma\r\n numero  3 pequeño \r\nnumero 5 mediano \r\nnumero 7 grande ",
+      "image": "/images/696c0f493c682_c7393ace-4fb2-4e25-b50a-042b65834bf3-bee03c36.jpg",
+      "images": [
+        "/images/696c0f493c682_c7393ace-4fb2-4e25-b50a-042b65834bf3-bee03c36.jpg",
+        "/images/696c0f493c931_c9dd0949-ac02-420b-bd9d-a7876453fa8c-56be2786.jpg",
+        "/images/696c0f493cc28_f7e5ba79-95b3-4f5d-b0d7-70389aa5bad1-64dcd3d2.jpg",
+        "/images/696c0f493cee8_80d9b54a-3031-4862-a50a-758dfcdd5977-43241992.jpg"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "176",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=176"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000188",
+      "name": "Colchoneta mat de yoga",
+      "categoryId": "de202026-1215-4000-8000-000000000008",
+      "price": 40,
+      "description": "Perfectamente enrollable y antideslizante.\r\n• Calidad superior, incluye bolso para su fácil transporte.\r\n• Hecho de espuma Eva (SIN latex, SIN PVC).\r\n• Muy ligera, así que es muy fácil de llevar a cualquier lugar.\r\n• Impermeable y de secado rápido\r\n• Libre de olores y ecológica.\r\n• Adecuado para Ejercicio y Fitness, Pilates, Yoga\r\n• Medidas: 183cm x 61cm x 0.6cm\r\n• Peso: 1.25kg\r\n• Grosor 6mm .viene con su funda .",
+      "image": "/images/69716a494e683_OIP-f2e6c950.webp",
+      "images": [
+        "/images/69716a494e683_OIP-f2e6c950.webp",
+        "/images/69716a494e896_OIP-283872a5.webp",
+        "/images/69716a494e9dc_OIP-45bbf8da.webp",
+        "/images/69716a494eb56_OIP-63a08ddb.webp",
+        "/images/69716a494ed04_OIP-83afc7cb.webp"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 1000,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "188",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=188"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000183",
+      "name": "Pelota pilates",
+      "categoryId": "de202026-1215-4000-8000-000000000008",
+      "price": 40,
+      "description": "Pelota de Yoga para ejercicio, gimnasia, Fitness, Pilates, ejercicio de equilibrio, gimnasio, Fitness, Yoga, pelota central, entrenamiento interior.viene con su inflador en caja.",
+      "image": "/images/69716083bab14_WhatsApp-Image-2025-12-05-at-11-23-49-PM-931aaf01.jpeg",
+      "images": [
+        "/images/69716083bab14_WhatsApp-Image-2025-12-05-at-11-23-49-PM-931aaf01.jpeg",
+        "/images/69716083bad5e_OIP-68a4d083.webp",
+        "/images/69716083baeb1_OIP-3ad3ab36.webp"
+      ],
+      "color": "",
+      "sizes": [
+        "Estándar"
+      ],
+      "stock": 99,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "183",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=183"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000002",
+      "name": "Manoplas palas ergonómicas de natación",
+      "categoryId": "de202026-1215-4000-8000-000000000001",
+      "price": 25,
+      "description": "Las palas manoplas de natación ergonómicas son accesorios diseñados para mejorar la técnica y fuerza durante el nado. Su forma se adapta a la mano, permitiendo un agarre más natural y cómodo. Estas palas aumentan la resistencia del agua, lo que ayuda a fortalecer los músculos del tren superior. Además, son ideales para entrenar la posición de la mano y la coordinación en el estilo de nado. Su diseño ergonómico reduce el riesgo de lesiones y mejora el rendimiento en la natación.",
+      "image": "/images/693b4e3ad38a5_9d976d61-c5ea-4f80-b680-6736166731cf-98937009.webp",
+      "images": [
+        "/images/693b4e3ad38a5_9d976d61-c5ea-4f80-b680-6736166731cf-98937009.webp",
+        "/images/693b0c57540cd_GuSQBUXcuiabU4T7x6za-4c6106f4.jpg",
+        "/images/693b0c5754309_KXspOv05g927LgsFVmdm-8ea58334.jpg",
+        "/images/693b4e3ad3bd1_44761dab-1896-4788-8a27-84211b236200-c5a03f46.jpg"
+      ],
+      "color": "azul, rosado, amarillo",
+      "sizes": [
+        "niños",
+        "adultos"
+      ],
+      "stock": 100,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "2",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=2"
+    },
+    {
+      "id": "de202026-1215-4001-8000-000000000017",
+      "name": "Set de buceo para niños",
+      "categoryId": "de202026-1215-4000-8000-000000000009",
+      "price": 45,
+      "description": "☺️¡Aventuras acuáticas garantizadas! Compra nuestra máscara de buceo y snorkel para niños, diseñados para ofrecer comodidad, seguridad y diversión en cada inmersión. ¡Haz que tus pequeños descubran el mundo marino con facilidad y confianza👋\r\n\r\n",
+      "image": "/images/693b19c2a877a_9ac0be20-5905-42fd-91cc-bfadc42a3510-8e451c58.webp",
+      "images": [
+        "/images/693b19c2a877a_9ac0be20-5905-42fd-91cc-bfadc42a3510-8e451c58.webp",
+        "/images/693b19c2a89f7_62897586-ff13-4e64-b95d-70575b2b3be0-ef825ad3.webp",
+        "/images/693b19c2a8b9e_a7767ed2-6295-4f7e-9fe1-cdeeb6477f9a-ff13d3b3.webp",
+        "/images/693b19c2a8da1_5e4ce658-c1e5-45b9-b022-3fb1513883d2-65680b76.webp",
+        "/images/693b57e853a90_WhatsApp-Image-2025-12-11-at-6-09-21-PM-5080a33f.jpeg",
+        "/images/693b57e853d2c_WhatsApp-Image-2025-12-11-at-6-08-50-PM-dc567f1f.jpeg"
+      ],
+      "color": "",
+      "sizes": [
+        "Niños"
+      ],
+      "stock": 98,
+      "available": true,
+      "visible": true,
+      "demo": false,
+      "badge": "",
+      "sourceId": "17",
+      "sourceUrl": "https://multideportes-internacional-sac.tiendaes.com/?id=17"
+    }
+  ]
+}
