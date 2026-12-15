@@ -728,6 +728,9 @@ export default function App() {
             <a href={store.facebook} target="_blank" rel="noreferrer">
               Facebook
             </a>
+            <a href={store.instagram} target="_blank" rel="noreferrer">
+              Instagram
+            </a>
             <a href={store.tiktok} target="_blank" rel="noreferrer">
               TikTok
             </a>
