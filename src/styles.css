@@ -1551,6 +1551,68 @@ section[id] {
   position: relative;
 }
 
+.category-share-button {
+  background: #e7f4fc;
+  color: var(--primary-dark);
+  border: 1px solid #9bd2f2;
+  padding: 10px 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+.category-share-button:hover {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.category-share-dialog {
+  display: grid;
+  gap: 16px;
+}
+
+.category-share-dialog h2 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.category-share-dialog p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.category-share-dialog label {
+  display: grid;
+  gap: 8px;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.category-share-dialog input {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid #c5d2db;
+  border-radius: 6px;
+  background: #f5f8fa;
+  color: var(--ink);
+  font-size: 0.9rem;
+}
+
+.category-share-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.share-status {
+  min-height: 1.2em;
+  color: var(--primary-dark);
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
 .share-menu {
   background: #fff;
   padding: 20px;

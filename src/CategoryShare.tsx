@@ -38,8 +38,8 @@ export function CategoryShare({ category }: { category: Category }) {
   }
 
   return <>
-    <button className="button secondary category-share-button" onClick={() => { setMessage(''); setOpen(true); }}>
-      <Icon name="share" size={19}/>Compartir categoría
+    <button className="button category-share-button" onClick={() => { setMessage(''); setOpen(true); }}>
+      <Icon name="share" size={18}/>Compartir {category.name}
     </button>
     {open && <Dialog title="Compartir categoría" onClose={() => setOpen(false)}>
       <div className="category-share-dialog">
