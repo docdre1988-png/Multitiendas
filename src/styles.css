@@ -1729,6 +1729,36 @@ section[id] {
   .hero-vertical {
     right: 0;
   }
+  .catalog-head {
+    display: block;
+    padding-top: 24px;
+  }
+  .catalog-head-right {
+    margin-top: 14px;
+  }
+  .catalog-head-right select,
+  .category-share-button {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .sport-tile {
+    flex: 0 0 146px;
+    padding: 8px;
+  }
+  .category-picture {
+    height: 110px;
+  }
+  .category-picture span {
+    font-size: 0.92rem;
+    padding: 5px 8px;
+  }
+  .sport-tile h3 {
+    font-size: 0.84rem;
+    margin-top: 9px;
+  }
+  .sport-tile p {
+    font-size: 0.74rem;
+  }
   .catalog-shell {
     grid-template-columns: 1fr;
   }
@@ -1740,7 +1770,53 @@ section[id] {
   }
   .product-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
+    gap: 10px;
+  }
+  .product-card {
+    border-radius: 6px;
+  }
+  .product-photo {
+    padding: 8px;
+  }
+  .product-badge {
+    top: 6px;
+    left: 6px;
+    padding: 3px 6px;
+    font-size: 0.6rem;
+  }
+  .product-body {
+    padding: 10px 10px 12px;
+  }
+  .product-meta {
+    font-size: 0.62rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 4px;
+  }
+  .product-card h3 {
+    font-size: 0.85rem;
+    line-height: 1.25;
+    margin-bottom: 8px;
+    min-height: 2.5em;
+  }
+  .card-bottom {
+    gap: 6px;
+    padding-top: 4px;
+  }
+  .price-stack {
+    gap: 4px;
+  }
+  .card-bottom strong {
+    font-size: 1.02rem;
+  }
+  .card-bottom del {
+    font-size: 0.72rem;
+  }
+  .add-button {
+    width: 32px;
+    height: 32px;
+    border-radius: 5px;
   }
   .quick-view {
     display: none;
