@@ -354,7 +354,7 @@ export default function App() {
                   </p>
                   <div className="hero-buttons">
                     <a className="button primary" href="#catalogo">
-                      Comprar ahora
+                      Ver catálogo
                     </a>
                     <a className="button outline" href={contact} target="_blank" rel="noreferrer">
                       Cotizar por WhatsApp

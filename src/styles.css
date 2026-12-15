@@ -467,6 +467,10 @@ section[id] {
   flex-wrap: wrap;
 }
 
+.hero-buttons .button {
+  min-width: 220px;
+}
+
 .hero-stats {
   display: flex;
   gap: 32px;
@@ -1754,6 +1758,9 @@ section[id] {
   }
   .hero-copy {
     padding: 36px 0 0;
+  }
+  .hero-buttons .button {
+    width: 100%;
   }
   .hero-product {
     height: 360px;
