@@ -136,11 +136,55 @@ const prodRows = products
   .map((p) => `(${cols.map((k) => quote(p[k])).join(',')})`)
   .join(',\n');
 
-const sql = `-- MULTIDEPORTES INTERNACIONAL: Base de datos completa (${initialCatalog.categories.length} categorías, ${products.length} productos)
--- Ejecutar en el proyecto Supabase de Multideportes DESPUÉS de setup.sql (o sobre las tablas ya creadas).
--- Los 20 productos iniciales quedan visibles (visible = true) y los 175 restantes quedan ocultos (visible = false)
--- para que el cliente los revise, actualice precios/stock y los publique progresivamente desde /admin.
+const sql = `-- MULTIDEPORTES INTERNACIONAL: Base de datos completa y autocontenida (${initialCatalog.categories.length} categorías, ${products.length} productos)
+-- Puede ejecutarse directamente en un proyecto Supabase vacío o ya existente (100% idempotente).
+-- Los 20 productos iniciales quedan publicados (visible = true) y los 175 restantes quedan guardados
+-- como ocultos (visible = false) con su stock, precios y descripciones completas para publicarlos luego.
 begin;
+
+create table if not exists public.categories (
+  id uuid primary key default gen_random_uuid(),
+  name text not null check(length(name) between 1 and 200),
+  subtitle text not null default '',
+  created_at timestamptz not null default now()
+);
+
+create table if not exists public.products (
+  id uuid primary key default gen_random_uuid(),
+  name text not null,
+  "categoryId" uuid not null references public.categories(id) on delete restrict,
+  price numeric(10,2) not null check(price >= 0),
+  description text not null default '',
+  image text not null default '',
+  color text not null default '',
+  sizes jsonb not null default '["Única"]',
+  available boolean not null default true,
+  visible boolean not null default true,
+  demo boolean not null default false,
+  badge text not null default '',
+  images jsonb not null default '[]',
+  stock integer check(stock >= 0),
+  "originalPrice" numeric(10,2),
+  "sourceId" text,
+  "sourceUrl" text,
+  created_at timestamptz not null default now()
+);
+
+alter table public.products enable row level security;
+alter table public.categories enable row level security;
+revoke all on public.products, public.categories from anon, authenticated;
+grant select on public.products, public.categories to anon, authenticated;
+grant all on public.products, public.categories to service_role;
+
+drop policy if exists "public categories" on public.categories;
+create policy "public categories" on public.categories for select to anon, authenticated using (true);
+
+drop policy if exists "visible products" on public.products;
+create policy "visible products" on public.products for select to anon, authenticated using (visible = true);
+
+insert into storage.buckets(id, name, public, file_size_limit, allowed_mime_types)
+values('products', 'products', true, 2000000, array['image/jpeg', 'image/png', 'image/webp'])
+on conflict (id) do nothing;
 
 insert into public.categories (id, name, subtitle) values
 ${catRows}

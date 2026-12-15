@@ -29,6 +29,9 @@ test('la base completa conserva 195 productos, 9 categorías y 20 publicados ini
   assert.equal(published.products.length, 20);
 
   const sql = await fs.readFile(path.join(process.cwd(), 'db/catalogo-completo-195.sql'), 'utf8');
+  assert.ok(sql.includes('create table if not exists public.categories'));
+  assert.ok(sql.includes('create table if not exists public.products'));
+  assert.ok(sql.includes('insert into storage.buckets'));
   assert.ok(sql.includes('insert into public.categories'));
   assert.ok(sql.includes('insert into public.products'));
   assert.ok(sql.includes('on conflict (id) do update'));
