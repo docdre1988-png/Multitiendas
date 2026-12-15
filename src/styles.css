@@ -1335,9 +1335,36 @@ section[id] {
   border-radius: 999px;
 }
 
+.description-box {
+  margin-bottom: 14px;
+}
+
 .description {
   white-space: pre-line;
   font-size: 0.94rem;
+  margin-bottom: 0;
+}
+
+.description.clamped {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.description-toggle {
+  border: 0;
+  background: transparent;
+  padding: 4px 0 0;
+  color: var(--primary);
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.description-toggle:hover {
+  color: var(--primary-dark);
 }
 
 .detail-color {

@@ -21,7 +21,9 @@ const discountPercent = (p: Product) =>
 function Detail({ p, add }: { p: Product; add: (p: Product, s: string) => void }) {
   const [photo, setPhoto] = useState(p.image);
   const [size, setSize] = useState(p.sizes[0] || 'Estándar');
+  const [expanded, setExpanded] = useState(false);
   const pct = discountPercent(p);
+  const isLong = p.description.length > 180 || p.description.split(/\r?\n/).length > 4;
 
   return (
     <div className="product-detail">
@@ -57,7 +59,21 @@ function Detail({ p, add }: { p: Product; add: (p: Product, s: string) => void }
           <i className="stock-dot" />
           {p.available ? 'Disponible para envío inmediato' : 'Agotado'}
         </span>
-        <p className="description">{p.description}</p>
+        <div className="description-box">
+          <p className={isLong && !expanded ? 'description clamped' : 'description'}>
+            {p.description}
+          </p>
+          {isLong && (
+            <button
+              type="button"
+              className="description-toggle"
+              aria-expanded={expanded}
+              onClick={() => setExpanded((v) => !v)}
+            >
+              {expanded ? 'Ver menos' : 'Ver más'}
+            </button>
+          )}
+        </div>
         {p.color && <p className="detail-color">Colores publicados: {p.color}</p>}
         <fieldset className="size-picker">
           <legend>Opción / Talla</legend>
