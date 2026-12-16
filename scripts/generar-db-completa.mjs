@@ -28,7 +28,9 @@ function formatName(raw) {
   return trimmed.toLocaleLowerCase('es').replace(/^./, (ch) => ch.toUpperCase());
 }
 
-const products = source.productos.map((p) => {
+const products = [];
+let copiedImages = 0;
+for (const p of source.productos) {
   const id = String(p.id);
   const cat = categoryBySourceName.get(p.categoria);
   if (!cat) {
@@ -38,9 +40,22 @@ const products = source.productos.map((p) => {
   const imageResources = (p.recursos || []).filter(
     (r) => r.tipo === 'imagen' && r.archivo_local
   );
-  const localImages = imageResources.map(
-    (r) => '/images/' + path.basename(r.archivo_local)
-  );
+  const localImages = [];
+  for (const r of imageResources) {
+    const filename = path.basename(r.archivo_local);
+    const srcPath = path.join(extractionDir, r.archivo_local);
+    const destPath = path.join(root, 'public', 'images', filename);
+    if (
+      await fs
+        .stat(srcPath)
+        .then(() => true)
+        .catch(() => false)
+    ) {
+      await fs.copyFile(srcPath, destPath);
+      copiedImages++;
+      localImages.push('/images/' + filename);
+    }
+  }
   const backupFiles = imageResources.map((r) => r.archivo_local);
 
   const regularPrice = Number(p.precio) || 0;
@@ -48,9 +63,8 @@ const products = source.productos.map((p) => {
   const price = discountPrice > 0 ? discountPrice : regularPrice;
   const originalPrice = discountPrice > 0 ? regularPrice : undefined;
   const stock = Number(p.stock_publicado ?? p.stock ?? 0);
-  const isPublishedInitially = selectedIds.has(id);
 
-  return {
+  products.push({
     id: `de202026-1215-4001-8000-${id.padStart(12, '0')}`,
     name: formatName(p.nombre),
     categoryId: cat.id,
@@ -69,14 +83,27 @@ const products = source.productos.map((p) => {
       : ['Estándar'],
     stock,
     available: stock > 0,
-    visible: isPublishedInitially,
+    visible: true,
     demo: false,
     badge: discountPrice > 0 ? 'Oferta' : p.mas_pedido === '1' ? 'Destacado' : '',
     sourceId: id,
     sourceUrl: p.url_origen,
     backupImages: backupFiles,
-  };
-});
+  });
+}
+
+// Actualizar public/catalog.json con los 195 productos publicados
+await fs.writeFile(
+  path.join(root, 'public', 'catalog.json'),
+  JSON.stringify(
+    {
+      categories: initialCatalog.categories,
+      products: products.map(({ categoryName: _cn, backupImages: _bi, ...rest }) => rest),
+    },
+    null,
+    2
+  )
+);
 
 await fs.mkdir(outDir, { recursive: true });
 
@@ -205,6 +232,7 @@ on conflict (id) do update set
   sizes = excluded.sizes,
   stock = excluded.stock,
   available = excluded.available,
+  visible = excluded.visible,
   badge = excluded.badge,
   "originalPrice" = excluded."originalPrice",
   "sourceId" = excluded."sourceId",
@@ -286,6 +314,6 @@ await fs.writeFile(path.join(outDir, 'README.md'), dbReadme);
 console.log({
   categories: initialCatalog.categories.length,
   totalProducts: products.length,
-  visibleInitially: products.filter((p) => p.visible).length,
-  hiddenForLater: products.filter((p) => !p.visible).length,
+  copiedImages,
+  visibleProducts: products.filter((p) => p.visible).length,
 });
