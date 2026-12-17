@@ -45,7 +45,7 @@ export default async function handler(req, res) {
     }
     if (!authenticated(req.headers.cookie)) return send(401, { error: 'Inicia sesión para continuar.' });
     if (action === 'logout' && method === 'POST') { res.setHeader('Set-Cookie', cookie('', true)); return send(200, { ok: true }); }
-    if (action === 'catalog' && method === 'GET') { const [p,c] = await Promise.all([db().from('products').select('*').order('created_at'),db().from('categories').select('*').order('created_at')]); if (p.error || c.error) throw new Error('No se pudo cargar el catálogo. Comprueba setup.sql.'); return send(200, { products: p.data, categories: c.data }); }
+    if (action === 'catalog' && method === 'GET') { const [p,c] = await Promise.all([db().from('products').select('*').order('created_at', { ascending: false }),db().from('categories').select('*').order('created_at')]); if (p.error || c.error) throw new Error('No se pudo cargar el catálogo. Comprueba setup.sql.'); return send(200, { products: p.data, categories: c.data }); }
     if (['products','categories'].includes(action)) {
       const input = await body(req);
       if (method === 'POST' || method === 'PUT') { const record = validate(action, input); const query = method === 'POST' ? db().from(action).insert(record) : db().from(action).update(record).eq('id', text(input.id)); const { error } = await query; if (error) throw new Error('No se pudo guardar. Comprueba la categoría y los datos.'); return send(200, { ok: true }); }
