@@ -155,14 +155,20 @@ export default function Admin() {
     return map;
   }, [catalog.products]);
 
-  const filteredProducts = useMemo(() => {
+  const categoryScopedProducts = useMemo(() => {
     const q = clean(search.trim());
-    const list = catalog.products.filter((p) => {
+    return catalog.products.filter((p) => {
       if (categoryFilter !== 'all' && p.categoryId !== categoryFilter) return false;
+      if (q && !clean(p.name + ' ' + p.description).includes(q)) return false;
+      return true;
+    });
+  }, [catalog.products, categoryFilter, search]);
+
+  const filteredProducts = useMemo(() => {
+    const list = categoryScopedProducts.filter((p) => {
       if (statusFilter === 'visible' && !p.visible) return false;
       if (statusFilter === 'hidden' && p.visible) return false;
       if (statusFilter === 'out' && p.available) return false;
-      if (q && !clean(p.name + ' ' + p.description).includes(q)) return false;
       return true;
     });
 
@@ -176,7 +182,7 @@ export default function Admin() {
       return [...list].sort((a, b) => b.price - a.price);
     }
     return list;
-  }, [catalog.products, categoryFilter, statusFilter, search, sortBy]);
+  }, [categoryScopedProducts, statusFilter, sortBy]);
 
   const totalPages = Math.max(1, Math.ceil(filteredProducts.length / PAGE_SIZE));
   const currentPage = Math.min(page, totalPages);
@@ -185,8 +191,9 @@ export default function Admin() {
     currentPage * PAGE_SIZE
   );
 
-  const visibleCount = catalog.products.filter((p) => p.visible).length;
-  const hiddenCount = catalog.products.length - visibleCount;
+  const visibleCount = categoryScopedProducts.filter((p) => p.visible).length;
+  const hiddenCount = categoryScopedProducts.length - visibleCount;
+  const outCount = categoryScopedProducts.filter((p) => !p.available).length;
 
   const alerts = (
     <>
@@ -323,29 +330,34 @@ export default function Admin() {
                 </div>
 
                 <div className="admin-quick-actions">
-                  <button
-                    className="button secondary"
-                    onClick={() => {
-                      setCategory({ id: '', name: '', subtitle: '' });
-                      setError('');
-                      setNotice('');
-                    }}
-                  >
-                    + Nueva categoría
-                  </button>
-                  <button
-                    className="button primary"
-                    onClick={() => {
-                      setProduct({
-                        ...blank,
-                        categoryId: catalog.categories[0]?.id || '',
-                      });
-                      setError('');
-                      setNotice('');
-                    }}
-                  >
-                    + Nuevo producto
-                  </button>
+                  {tab === 'categories' ? (
+                    <button
+                      className="button primary"
+                      onClick={() => {
+                        setCategory({ id: '', name: '', subtitle: '' });
+                        setError('');
+                        setNotice('');
+                      }}
+                    >
+                      + Nueva categoría
+                    </button>
+                  ) : (
+                    <button
+                      className="button primary"
+                      onClick={() => {
+                        setProduct({
+                          ...blank,
+                          categoryId:
+                            (categoryFilter !== 'all' ? categoryFilter : catalog.categories[0]?.id) ||
+                            '',
+                        });
+                        setError('');
+                        setNotice('');
+                      }}
+                    >
+                      + Nuevo producto
+                    </button>
+                  )}
                 </div>
               </div>
 
@@ -410,6 +422,7 @@ export default function Admin() {
                   </div>
 
                   <div className="admin-status-pills">
+                    <span className="pills-label">Estado:</span>
                     <button
                       className={statusFilter === 'all' ? 'pill active' : 'pill'}
                       onClick={() => {
@@ -417,7 +430,7 @@ export default function Admin() {
                         setPage(1);
                       }}
                     >
-                      Todos ({catalog.products.length})
+                      Todos ({categoryScopedProducts.length})
                     </button>
                     <button
                       className={statusFilter === 'visible' ? 'pill active' : 'pill'}
@@ -426,7 +439,7 @@ export default function Admin() {
                         setPage(1);
                       }}
                     >
-                      Visibles ({visibleCount})
+                      Publicados ({visibleCount})
                     </button>
                     <button
                       className={statusFilter === 'hidden' ? 'pill active' : 'pill'}
@@ -444,7 +457,7 @@ export default function Admin() {
                         setPage(1);
                       }}
                     >
-                      Agotados ({catalog.products.filter((p) => !p.available).length})
+                      Agotados ({outCount})
                     </button>
                   </div>
 
@@ -503,7 +516,7 @@ export default function Admin() {
                                 {categoryNameById.get(p.categoryId) || 'Sin categoría'}
                               </span>
                               <span className={p.visible ? 'badge-ok' : 'badge-muted'}>
-                                {p.visible ? 'Visible' : 'Oculto'}
+                                {p.visible ? 'Publicado' : 'Oculto'}
                               </span>
                               {!p.available && <span className="badge-warn">Agotado</span>}
                             </div>

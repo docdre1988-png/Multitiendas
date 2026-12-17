@@ -306,9 +306,17 @@
 
 .admin-status-pills {
   display: flex;
+  align-items: center;
   gap: 8px;
   flex-wrap: wrap;
   margin-bottom: 14px;
+}
+
+.pills-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #9cb5c4;
+  margin-right: 2px;
 }
 
 .pill {
@@ -739,7 +747,7 @@
   }
   .admin-quick-actions {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
   .admin-quick-actions .button {
     padding: 11px 10px;
