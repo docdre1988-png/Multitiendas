@@ -1080,6 +1080,24 @@ section[id] {
   border-color: var(--primary);
 }
 
+.load-more-wrap {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.load-more-count {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.load-more-button {
+  min-width: 260px;
+}
+
 /* About & Service strip & Footer */
 .about-section {
   background: var(--navy);

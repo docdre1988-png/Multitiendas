@@ -566,18 +566,6 @@ export default function Admin() {
                       </button>
                     </nav>
                   )}
-
-                  {catalog.products.length > 0 && (
-                    <div className="admin-import-footer">
-                      <button
-                        className="button secondary"
-                        disabled={busy}
-                        onClick={() => void run(importCatalog)}
-                      >
-                        {busy ? 'Procesando…' : 'Sincronizar catálogo inicial'}
-                      </button>
-                    </div>
-                  )}
                 </section>
               ) : (
                 <section aria-label="Gestión de categorías">

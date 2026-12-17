@@ -6,6 +6,8 @@ import { Dialog, Icon, ProductImage } from './components';
 import { CategoryShare } from './CategoryShare';
 import { scopeCatalog, sharedCategoryFromSearch, catalogCartKey } from './category-sharing';
 
+const INITIAL_VISIBLE = 16;
+
 const clean = (s: string) =>
   s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
@@ -109,6 +111,7 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [sort, setSort] = useState('featured');
   const [onlyDeals, setOnlyDeals] = useState(false);
+  const [visibleLimit, setVisibleLimit] = useState(INITIAL_VISIBLE);
   const [menu, setMenu] = useState(false);
   const [selected, setSelected] = useState<Product | null>(null);
   const [bag, setBag] = useState(false);
@@ -173,6 +176,10 @@ export default function App() {
     window.addEventListener('keydown', close);
     return () => window.removeEventListener('keydown', close);
   }, []);
+
+  useEffect(() => {
+    setVisibleLimit(INITIAL_VISIBLE);
+  }, [category, query, sort, onlyDeals]);
 
   const products = data?.products || [];
   const categories = data?.categories || [];
@@ -600,56 +607,72 @@ export default function App() {
                   </button>
                 </div>
               ) : (
-                <div className="product-grid">
-                  {filtered.map((p, idx) => {
-                    const pct = discountPercent(p);
-                    const isDeal = pct > 0 || p.badge === 'Oferta';
-                    return (
-                      <article
-                        className="product-card"
-                        style={{ animationDelay: `${Math.min(idx * 35, 280)}ms` }}
-                        key={p.id}
-                      >
-                        <button
-                          className="product-photo"
-                          aria-label={`Ver ${p.name}`}
-                          onClick={() => setSelected(p)}
+                <>
+                  <div className="product-grid">
+                    {filtered.slice(0, visibleLimit).map((p, idx) => {
+                      const pct = discountPercent(p);
+                      const isDeal = pct > 0 || p.badge === 'Oferta';
+                      return (
+                        <article
+                          className="product-card"
+                          style={{ animationDelay: `${Math.min(idx * 35, 280)}ms` }}
+                          key={p.id}
                         >
-                          <ProductImage src={p.image} alt={p.name} />
-                          {(p.badge || pct > 0) && (
-                            <span className={isDeal ? 'product-badge deal' : 'product-badge'}>
-                              {pct > 0 ? `-${pct}% OFERTA` : p.badge}
-                            </span>
-                          )}
-                          <span className="quick-view">VISTA RÁPIDA</span>
-                        </button>
+                          <button
+                            className="product-photo"
+                            aria-label={`Ver ${p.name}`}
+                            onClick={() => setSelected(p)}
+                          >
+                            <ProductImage src={p.image} alt={p.name} />
+                            {(p.badge || pct > 0) && (
+                              <span className={isDeal ? 'product-badge deal' : 'product-badge'}>
+                                {pct > 0 ? `-${pct}% OFERTA` : p.badge}
+                              </span>
+                            )}
+                            <span className="quick-view">VISTA RÁPIDA</span>
+                          </button>
 
-                        <div className="product-body">
-                          <div className="product-meta">
-                            {categories.find((c) => c.id === p.categoryId)?.name}
-                          </div>
-                          <h3>
-                            <button onClick={() => setSelected(p)}>{p.name}</button>
-                          </h3>
-                          <div className="card-bottom">
-                            <div className="price-stack">
-                              <strong>{money(p.price)}</strong>
-                              {p.originalPrice && <del>{money(p.originalPrice)}</del>}
+                          <div className="product-body">
+                            <div className="product-meta">
+                              {categories.find((c) => c.id === p.categoryId)?.name}
                             </div>
-                            <button
-                              className="add-button"
-                              disabled={!p.available}
-                              aria-label={`Elegir ${p.name}`}
-                              onClick={() => setSelected(p)}
-                            >
-                              <Icon name="bag" size={18} />
-                            </button>
+                            <h3>
+                              <button onClick={() => setSelected(p)}>{p.name}</button>
+                            </h3>
+                            <div className="card-bottom">
+                              <div className="price-stack">
+                                <strong>{money(p.price)}</strong>
+                                {p.originalPrice && <del>{money(p.originalPrice)}</del>}
+                              </div>
+                              <button
+                                className="add-button"
+                                disabled={!p.available}
+                                aria-label={`Elegir ${p.name}`}
+                                onClick={() => setSelected(p)}
+                              >
+                                <Icon name="bag" size={18} />
+                              </button>
+                            </div>
                           </div>
-                        </div>
-                      </article>
-                    );
-                  })}
-                </div>
+                        </article>
+                      );
+                    })}
+                  </div>
+                  {filtered.length > visibleLimit && (
+                    <div className="load-more-wrap">
+                      <p className="load-more-count">
+                        Mostrando {Math.min(visibleLimit, filtered.length)} de {filtered.length} productos
+                      </p>
+                      <button
+                        type="button"
+                        className="button primary load-more-button"
+                        onClick={() => setVisibleLimit((n) => n + INITIAL_VISIBLE)}
+                      >
+                        Cargar más productos ({filtered.length - visibleLimit} restantes)
+                      </button>
+                    </div>
+                  )}
+                </>
               )}
             </div>
           </div>
